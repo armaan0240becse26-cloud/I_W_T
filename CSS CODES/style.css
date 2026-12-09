@@ -1,0 +1,33 @@
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    margin: 0;
+}
+
+/* Class Selector */
+.container {
+    width: 85%;
+    margin: 20px auto;
+    border: 2px solid navy;
+    border-radius: 10px;
+}
+
+/* Element Selector */
+ul {
+    font-size: 18px;
+    line-height: 2;
+}
+
+/* Hover Selector */
+li:hover {
+    color: red;
+}
+
+/* Footer Styling */
+footer {
+    padding: 10px;
+}
