@@ -10,7 +10,7 @@ FILES REQUIRED 1. index.html 2. style.css
 Student Profile
         <h1 id="student-name">Student Profile</h1>
 
-        <p class="info">Name: Dolly</p>
+        <p class="info">Name: Armaan</p>
         <p class="info">Course: B.Tech CSE</p>
         <p class="info">Year: First Year</p>
 
